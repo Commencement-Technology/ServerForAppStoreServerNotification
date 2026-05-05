@@ -5,7 +5,7 @@ In-App Purchase events in real time and learn of unreported external purchase
 tokens.
 
 For more details, please refer to my blog
-[A Server Endpoint For App Store Server Notifications]()
+[A Server Endpoint For App Store Server Notifications](https://medium.com/@itsuki.enjoy/a-server-endpoint-for-app-store-server-notifications-dad784189a0a)
 
 ### Set up Env
 
